@@ -1,33 +1,46 @@
-<p>
+<p align="center">
   <a href="https://github.com/sakshamg0126">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=sakshamg0126&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178655592%3Fv%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=sakshamg0126&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178655592%3Fv%3D4&amp;mode=light" alt="sakshamg0126 — Architectural Blueprint CAD" width="100%"></picture>
+    <img src="assets/hero.svg" alt="sakshamg0126 — Music composer & ML engineer in the making" width="100%">
   </a>
 </p>
 
-<p>
-  <a href="https://github.com/sakshamg0126"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=sakshamg0126&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=sakshamg0126&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@sakshamg0126" height="32"></picture></a>
-  <a href="https://github.com/Sakshamg0126/fraud-detection-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=sakshamg0126&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=fraud-detection-pipeline&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=sakshamg0126&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=fraud-detection-pipeline&amp;mode=light" alt="fraud-detection-pipeline" height="32"></picture></a>
-  <a href="https://github.com/sakshamg0126?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=sakshamg0126&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=sakshamg0126&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+<p align="center">
+  <a href="https://github.com/sakshamg0126"><b>@sakshamg0126</b></a> ·
+  <a href="https://github.com/Sakshamg0126/fraud-detection-pipeline"><b>fraud-detection-pipeline</b></a> ·
+  <a href="https://github.com/sakshamg0126?tab=repositories"><b>All repositories</b></a>
 </p>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=sakshamg0126&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=sakshamg0126&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+<p align="center"><img src="assets/sec-a.svg" alt="Selected Repositories" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/Sakshamg0126/fraud-detection-pipeline"><img src="assets/card-1.svg" alt="fraud-detection-pipeline" width="49%"></a>
+  <a href="https://github.com/Sakshamg0126/Simple-Projects"><img src="assets/card-2.svg" alt="Simple-Projects" width="49%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Sakshamg0126/Art-of-Picture"><img src="assets/card-3.svg" alt="Art-of-Picture" width="49%"></a>
+  <a href="https://github.com/Sakshamg0126/ArtExtract--GSoc26"><img src="assets/card-4.svg" alt="ArtExtract--GSoc26" width="49%"></a>
 </p>
 
-<p>
-  <a href="https://github.com/Sakshamg0126/fraud-detection-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=sakshamg0126&amp;skin=blueprint-cad&amp;i=0&amp;r=fraud-detection-pipeline&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=sakshamg0126&amp;skin=blueprint-cad&amp;i=0&amp;r=fraud-detection-pipeline&amp;mode=light" alt="fraud-detection-pipeline" width="49%"></picture></a>&nbsp;<a href="https://github.com/Sakshamg0126/Simple-Projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=sakshamg0126&amp;skin=blueprint-cad&amp;i=1&amp;r=Simple-Projects&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=sakshamg0126&amp;skin=blueprint-cad&amp;i=1&amp;r=Simple-Projects&amp;mode=light" alt="Simple-Projects" width="49%"></picture></a>
+<p align="center"><img src="assets/sec-b.svg" alt="Toolkit" width="100%"></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0d2040?style=for-the-badge&logo=python&logoColor=38bdf8&labelColor=0a1628&color=3b8fe0" alt="Python">
+  <img src="https://img.shields.io/badge/Jupyter-0d2040?style=for-the-badge&logo=jupyter&logoColor=38bdf8&labelColor=0a1628&color=3b8fe0" alt="Jupyter">
+  <img src="https://img.shields.io/badge/PyTorch-0d2040?style=for-the-badge&logo=pytorch&logoColor=38bdf8&labelColor=0a1628&color=3b8fe0" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Arch_Linux-0d2040?style=for-the-badge&logo=archlinux&logoColor=38bdf8&labelColor=0a1628&color=3b8fe0" alt="Arch Linux">
+  <img src="https://img.shields.io/badge/Hyprland-0d2040?style=for-the-badge&logo=hyprland&logoColor=38bdf8&labelColor=0a1628&color=3b8fe0" alt="Hyprland">
 </p>
 
-<p>
-  <a href="https://github.com/Sakshamg0126/Art-of-Picture"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=sakshamg0126&amp;skin=blueprint-cad&amp;i=2&amp;r=Art-of-Picture&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=sakshamg0126&amp;skin=blueprint-cad&amp;i=2&amp;r=Art-of-Picture&amp;mode=light" alt="Art-of-Picture" width="49%"></picture></a>&nbsp;<a href="https://github.com/Sakshamg0126/ArtExtract--GSoc26"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=sakshamg0126&amp;skin=blueprint-cad&amp;i=3&amp;r=ArtExtract--GSoc26&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=sakshamg0126&amp;skin=blueprint-cad&amp;i=3&amp;r=ArtExtract--GSoc26&amp;mode=light" alt="ArtExtract--GSoc26" width="49%"></picture></a>
+<p align="center"><img src="assets/sec-c.svg" alt="Current Work" width="100%"></p>
+
+- 🎼 Composing music and exploring how ML can meet audio
+- 🧠 Learning ML engineering, one small project at a time
+- 🔧 Tinkering with my CachyOS + Hyprland setup
+
+<p align="center"><img src="assets/sec-d.svg" alt="Connect" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/sakshamg0126"><img src="https://img.shields.io/badge/GitHub-sakshamg0126-0d2040?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0a1628&color=3b8fe0" alt="GitHub"></a>
 </p>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=sakshamg0126&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=sakshamg0126&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
-
-<p>
-  <a href="https://github.com/sakshamg0126"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=sakshamg0126&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=sakshamg0126&amp;skin=blueprint-cad&amp;mode=light" alt="sakshamg0126's contribution space shooter" width="100%"></picture></a>
-</p>
-
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sakshamg0126">GitSkins</a></sub>
+<p align="center"><img src="assets/footer.svg" alt="End of drawing" width="100%"></p>

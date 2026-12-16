@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="sakshamg0126 developer identity banner">
+<title>sakshamg0126 developer identity banner</title>
+<defs>
+<pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#12305a" stroke-width="0.6"/></pattern>
+<pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#12305a" stroke-width="1.4"/></pattern>
+</defs>
+<rect width="1200" height="420" fill="#0a1628"/>
+<rect width="1200" height="420" fill="url(#g1)"/>
+<rect width="1200" height="420" fill="url(#g2)"/>
+<rect x="8" y="8" width="1184" height="404" fill="none" stroke="#3b8fe0" stroke-width="2"/>
+<path d="M8 44H1192" stroke="#3b8fe0" stroke-width="1"/>
+<g stroke="#38bdf8" stroke-width="1.2" fill="none"><circle cx="22" cy="22" r="6"/><path d="M12 22H32M22 12V32"/></g>
+<g stroke="#38bdf8" stroke-width="1.2" fill="none"><circle cx="1178" cy="22" r="6"/><path d="M1168 22H1188M1178 12V32"/></g>
+<g stroke="#38bdf8" stroke-width="1.2" fill="none"><circle cx="22" cy="398" r="6"/><path d="M12 398H32M22 388V408"/></g>
+<g stroke="#38bdf8" stroke-width="1.2" fill="none"><circle cx="1178" cy="398" r="6"/><path d="M1168 398H1188M1178 388V408"/></g>
+<text x="50" y="31" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="normal" fill="#7ea6d6" text-anchor="start" letter-spacing="1">DWG NO. GH-SAKSHAMG0126 · REV 2026 · SCALE 1:1</text>
+<rect x="950" y="23" width="8" height="8" fill="#2dd4bf"/>
+<text x="964" y="31" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="0.5">github.com/sakshamg0126</text>
+<text x="40" y="88" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#38bdf8" text-anchor="start" letter-spacing="2">SPECIFICATION // DEVELOPER IDENTITY</text>
+<path d="M40 102H700" stroke="#3b8fe0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="40" y="170" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="1">SAKSHAMG0126</text>
+<text x="42" y="206" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="normal" fill="#b9d4f2" text-anchor="start" letter-spacing="0.3">Music composer &amp; ML engineer in the making</text>
+<path d="M40 232H640L656 248V282H56L40 266Z" fill="#0d2040" stroke="#3b8fe0" stroke-width="1.5"/>
+<text x="60" y="262" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="bold" fill="#38bdf8" text-anchor="start" letter-spacing="1">NOTE 01:</text>
+<text x="144" y="262" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="start" letter-spacing="0.5">Python · Jupyter Notebook · HTML · Music Composition</text>
+<text x="890" y="90" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="normal" fill="#7ea6d6" text-anchor="start" letter-spacing="1">FIG 1.0 · SIGNAL CORE</text>
+<path d="M860 190H1100M980 80V300" stroke="#12305a" stroke-width="1"/>
+<circle cx="980" cy="190" r="90" fill="none" stroke="#3b8fe0" stroke-width="1" stroke-dasharray="3 5"/>
+<circle cx="980" cy="190" r="90" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="130 436" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 980 190" to="360 980 190" dur="12s" repeatCount="indefinite"/></circle>
+<circle cx="980" cy="190" r="62" fill="#0d2040" stroke="#38bdf8" stroke-width="2"/>
+<rect x="930" y="183.0" width="5" height="14" rx="1" fill="#38bdf8"><animate attributeName="height" values="14;6;14" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="183.0;186.8;183.0" dur="1.2s" repeatCount="indefinite"/></rect>
+<rect x="939" y="176.0" width="5" height="28" rx="1" fill="#38bdf8"><animate attributeName="height" values="28;13;28" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="176.0;183.7;176.0" dur="1.5s" repeatCount="indefinite"/></rect>
+<rect x="948" y="167.0" width="5" height="46" rx="1" fill="#38bdf8"><animate attributeName="height" values="46;21;46" dur="1.7999999999999998s" repeatCount="indefinite"/><animate attributeName="y" values="167.0;179.7;167.0" dur="1.7999999999999998s" repeatCount="indefinite"/></rect>
+<rect x="957" y="175.0" width="5" height="30" rx="1" fill="#38bdf8"><animate attributeName="height" values="30;14;30" dur="2.0999999999999996s" repeatCount="indefinite"/><animate attributeName="y" values="175.0;183.2;175.0" dur="2.0999999999999996s" repeatCount="indefinite"/></rect>
+<rect x="966" y="159.0" width="5" height="62" rx="1" fill="#38bdf8"><animate attributeName="height" values="62;28;62" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="159.0;176.1;159.0" dur="1.2s" repeatCount="indefinite"/></rect>
+<rect x="975" y="172.0" width="5" height="36" rx="1" fill="#38bdf8"><animate attributeName="height" values="36;16;36" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="172.0;181.9;172.0" dur="1.5s" repeatCount="indefinite"/></rect>
+<rect x="984" y="164.0" width="5" height="52" rx="1" fill="#38bdf8"><animate attributeName="height" values="52;23;52" dur="1.7999999999999998s" repeatCount="indefinite"/><animate attributeName="y" values="164.0;178.3;164.0" dur="1.7999999999999998s" repeatCount="indefinite"/></rect>
+<rect x="993" y="178.0" width="5" height="24" rx="1" fill="#38bdf8"><animate attributeName="height" values="24;11;24" dur="2.0999999999999996s" repeatCount="indefinite"/><animate attributeName="y" values="178.0;184.6;178.0" dur="2.0999999999999996s" repeatCount="indefinite"/></rect>
+<rect x="1002" y="170.0" width="5" height="40" rx="1" fill="#38bdf8"><animate attributeName="height" values="40;18;40" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="170.0;181.0;170.0" dur="1.2s" repeatCount="indefinite"/></rect>
+<rect x="1011" y="181.0" width="5" height="18" rx="1" fill="#38bdf8"><animate attributeName="height" values="18;8;18" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="181.0;185.9;181.0" dur="1.5s" repeatCount="indefinite"/></rect>
+<rect x="1020" y="185.0" width="5" height="10" rx="1" fill="#38bdf8"><animate attributeName="height" values="10;4;10" dur="1.7999999999999998s" repeatCount="indefinite"/><animate attributeName="y" values="185.0;187.8;185.0" dur="1.7999999999999998s" repeatCount="indefinite"/></rect>
+<path d="M8 320H1192" stroke="#3b8fe0" stroke-width="1.5"/>
+<text x="32.0" y="352" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="normal" fill="#7ea6d6" text-anchor="start" letter-spacing="1.5">AUTHOR / HANDLE</text>
+<text x="32.0" y="386" font-family="'Courier New', Consolas, monospace" font-size="24" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="0.5">sakshamg0126</text>
+<path d="M304.0 320V412" stroke="#3b8fe0" stroke-width="1"/>
+<text x="328.0" y="352" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="normal" fill="#7ea6d6" text-anchor="start" letter-spacing="1.5">PUBLIC REPOSITORIES</text>
+<text x="328.0" y="386" font-family="'Courier New', Consolas, monospace" font-size="24" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="0.5">8 REPOS</text>
+<path d="M600.0 320V412" stroke="#3b8fe0" stroke-width="1"/>
+<text x="624.0" y="352" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="normal" fill="#7ea6d6" text-anchor="start" letter-spacing="1.5">FOLLOWERS</text>
+<text x="624.0" y="386" font-family="'Courier New', Consolas, monospace" font-size="24" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="0.5">1</text>
+<path d="M896.0 320V412" stroke="#3b8fe0" stroke-width="1"/>
+<text x="920.0" y="352" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="normal" fill="#7ea6d6" text-anchor="start" letter-spacing="1.5">PRIMARY STACK</text>
+<text x="920.0" y="386" font-family="'Courier New', Consolas, monospace" font-size="24" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="0.5">Python · ML</text>
+</svg>

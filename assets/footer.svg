@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="footer">
+<title>footer</title>
+<defs>
+<pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#12305a" stroke-width="0.6"/></pattern>
+<pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#12305a" stroke-width="1.4"/></pattern>
+</defs>
+<rect width="1200" height="64" fill="#0a1628"/>
+<rect width="1200" height="64" fill="url(#g1)"/>
+<rect width="1200" height="64" fill="url(#g2)"/>
+<rect x="2" y="2" width="1196" height="60" fill="#0d2040" stroke="#3b8fe0" stroke-width="1.5"/>
+<text x="24" y="38" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="normal" fill="#7ea6d6" text-anchor="start" letter-spacing="2">END OF DRAWING · SHEET 1 OF 1 · DRAWN BY SAKSHAMG0126</text>
+<text x="1176" y="38" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#2dd4bf" text-anchor="end" letter-spacing="2">APPROVED ✓</text>
+</svg>
