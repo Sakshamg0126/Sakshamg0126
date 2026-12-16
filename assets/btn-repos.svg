@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="56" viewBox="0 0 300 56" role="img" aria-label="ALL REPOSITORIES">
+<title>ALL REPOSITORIES</title>
+<defs>
+<pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#12305a" stroke-width="0.6"/></pattern>
+<pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#12305a" stroke-width="1.4"/></pattern>
+</defs>
+<rect width="300" height="56" fill="#0a1628"/>
+<rect width="300" height="56" fill="url(#g1)"/>
+<rect width="300" height="56" fill="url(#g2)"/>
+<path d="M2 2H288L298 12V54H12L2 44Z" fill="#0d2040" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="26" y="34" font-family="'Courier New', Consolas, monospace" font-size="14" font-weight="bold" fill="#38bdf8" text-anchor="start" letter-spacing="2.5">ALL REPOSITORIES</text>
+<path d="M262 38L274 26M263 26H274V37" stroke="#38bdf8" stroke-width="2" fill="none"/>
+</svg>

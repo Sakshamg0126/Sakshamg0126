@@ -4,13 +4,7 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/sakshamg0126"><b>@sakshamg0126</b></a> ·
-  <a href="https://github.com/Sakshamg0126/fraud-detection-pipeline"><b>fraud-detection-pipeline</b></a> ·
-  <a href="https://github.com/sakshamg0126?tab=repositories"><b>All repositories</b></a>
-</p>
-
-I'm a B.Tech student who learns by building. My projects are mostly in machine learning and data work, with some web development on the side. I'm at the stage where I can build working end-to-end projects, and I'm actively improving my code quality, testing and documentation.
+I'm a B.Tech student who learns by building. My work centres on machine learning, computer vision and data analysis, with some web development on the side. I can build working end-to-end projects, and I'm actively improving my code quality, testing and documentation.
 
 <p align="center"><img src="assets/sec-a.svg" alt="Selected Repositories" width="100%"></p>
 
@@ -25,40 +19,41 @@ I'm a B.Tech student who learns by building. My projects are mostly in machine l
 
 <p align="center"><img src="assets/sec-b.svg" alt="Technical Skills" width="100%"></p>
 
-| Area | Tools | Level |
-| :--- | :--- | :--- |
-| Languages | Python, HTML/CSS, TypeScript | Working knowledge |
-| Machine learning | NumPy, pandas, scikit-learn, Matplotlib | Working knowledge |
-| Deep learning | PyTorch | Learning |
-| Web | React, Tailwind CSS, FastAPI | Learning |
-| Tools | Git and GitHub, Jupyter, Linux (Arch), Docker | Working knowledge |
+<p align="center">
+  <img src="assets/skills.svg" width="100%" alt="Skills. Languages: Python, JavaScript, TypeScript, HTML/CSS (working). Deep learning: PyTorch, TensorFlow (learning). Computer vision: EfficientNet, image classification (learning). Data analysis: pandas, NumPy, Matplotlib (working). Web: React, Tailwind CSS, FastAPI (learning). Tools: Git, GitHub, Jupyter, Linux, Docker (working).">
+</p>
 
 <p align="center"><img src="assets/sec-c.svg" alt="Focus Areas" width="100%"></p>
 
-**Interests**
-
-- Applied machine learning, including tabular and fraud-detection problems
-- Computer vision and image-based ML
-- Open-source contribution and learning from real codebases
-- Full-stack apps that put a trained model behind an API
-
-**Currently working on**
-
-- Strengthening ML fundamentals: evaluation, validation and avoiding data leakage
-- Building a full-stack web application (React frontend, FastAPI backend)
-- Writing cleaner, better documented and tested project code
+<p align="center">
+  <img src="assets/panel-interests.svg" alt="Interests: machine learning and deep learning, computer vision, data analysis and visualisation, AI for social good, artistic and cultural applications of AI" width="49%">
+  <img src="assets/panel-current.svg" alt="Currently working on: ML fundamentals, a React and FastAPI app, cleaner tested code" width="49%">
+</p>
 
 <p align="center"><img src="assets/sec-d.svg" alt="Beyond Coursework" width="100%"></p>
 
-- Customising and maintaining my Linux desktop (Arch-based, Hyprland, dotfiles)
-- Self-hosting: a personal cloud with Nextcloud and Docker
-- Building small desktop tools and overlays with Python
-- Entering ML competitions to test myself on unfamiliar problems
+<p align="center">
+  <img src="assets/hobby-1.svg" alt="Linux desktop customisation" width="49%">
+  <img src="assets/hobby-2.svg" alt="Self-hosting" width="49%">
+</p>
+<p align="center">
+  <img src="assets/hobby-3.svg" alt="Building desktop tools" width="49%">
+  <img src="assets/hobby-4.svg" alt="ML competitions" width="49%">
+</p>
 
-<p align="center"><img src="assets/sec-e.svg" alt="Connect" width="100%"></p>
+<p align="center"><img src="assets/sec-e.svg" alt="Contribution Activity" width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com/sakshamg0126"><img src="https://img.shields.io/badge/GitHub-sakshamg0126-0d2040?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0a1628&color=3b8fe0" alt="GitHub"></a>
+  <a href="https://github.com/sakshamg0126"><img src="assets/contributions.svg" alt="Contribution activity for the last 12 months" width="100%"></a>
 </p>
+
+<p align="center"><img src="assets/sec-f.svg" alt="Connect" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/sakshamg0126"><img src="assets/btn-github.svg" alt="GitHub profile" width="270"></a>&nbsp;&nbsp;
+  <a href="https://github.com/sakshamg0126?tab=repositories"><img src="assets/btn-repos.svg" alt="All repositories" width="270"></a>
+</p>
+
+<!-- To add more buttons (LinkedIn, email), add a button() entry in build_assets.py, rebuild, and link it here. -->
 
 <p align="center"><img src="assets/footer.svg" alt="End of drawing" width="100%"></p>

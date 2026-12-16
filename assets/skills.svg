@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Technical skills">
+<title>Technical skills</title>
+<defs>
+<pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#12305a" stroke-width="0.6"/></pattern>
+<pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#12305a" stroke-width="1.4"/></pattern>
+</defs>
+<rect width="1200" height="430" fill="#0a1628"/>
+<rect width="1200" height="430" fill="url(#g1)"/>
+<rect width="1200" height="430" fill="url(#g2)"/>
+<rect x="2" y="2" width="1196" height="426" fill="#0d2040" stroke="#3b8fe0" stroke-width="1.5"/>
+<text x="30" y="34" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="normal" fill="#7ea6d6" text-anchor="start" letter-spacing="2">AREA</text>
+<text x="260" y="34" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="normal" fill="#7ea6d6" text-anchor="start" letter-spacing="2">TOOLS</text>
+<text x="900" y="34" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="normal" fill="#7ea6d6" text-anchor="start" letter-spacing="2">PROFICIENCY</text>
+<path d="M2 48H1198" stroke="#3b8fe0" stroke-width="1"/>
+<text x="30" y="91.0" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="1.5">LANGUAGES</text>
+<path d="M260 71.0H329.4L335.4 77.0V101.0H266L260 95.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="297.7" y="90.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">Python</text>
+<path d="M345.4 71.0H446.4L452.4 77.0V101.0H351.4L345.4 95.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="398.9" y="90.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">JavaScript</text>
+<path d="M462.4 71.0H563.4L569.4 77.0V101.0H468.4L462.4 95.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="515.9" y="90.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">TypeScript</text>
+<path d="M579.4 71.0H664.6L670.6 77.0V101.0H585.4L579.4 95.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="625.0" y="90.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">HTML/CSS</text>
+<rect x="900" y="82.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="928" y="82.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="956" y="82.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="984" y="82.0" width="22" height="8" fill="#12305a"/>
+<rect x="1012" y="82.0" width="22" height="8" fill="#12305a"/>
+<text x="1056" y="90.0" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="bold" fill="#38bdf8" text-anchor="start" letter-spacing="1.5">WORKING</text>
+<path d="M24 116H1176" stroke="#12305a" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="30" y="151.0" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="1.5">DEEP LEARNING</text>
+<path d="M260 131.0H337.3L343.3 137.0V161.0H266L260 155.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="301.65" y="150.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">PyTorch</text>
+<path d="M353.3 131.0H454.3L460.3 137.0V161.0H359.3L353.3 155.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="406.8" y="150.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">TensorFlow</text>
+<rect x="900" y="142.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="928" y="142.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="956" y="142.0" width="22" height="8" fill="#12305a"/>
+<rect x="984" y="142.0" width="22" height="8" fill="#12305a"/>
+<rect x="1012" y="142.0" width="22" height="8" fill="#12305a"/>
+<text x="1056" y="150.0" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="bold" fill="#7ea6d6" text-anchor="start" letter-spacing="1.5">LEARNING</text>
+<path d="M24 176H1176" stroke="#12305a" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="30" y="211.0" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="1.5">COMPUTER VISION</text>
+<path d="M260 191.0H376.8L382.8 197.0V221.0H266L260 215.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="321.4" y="210.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">EfficientNet</text>
+<path d="M392.8 191.0H572.8L578.8 197.0V221.0H398.8L392.8 215.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="485.8" y="210.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">Image classification</text>
+<rect x="900" y="202.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="928" y="202.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="956" y="202.0" width="22" height="8" fill="#12305a"/>
+<rect x="984" y="202.0" width="22" height="8" fill="#12305a"/>
+<rect x="1012" y="202.0" width="22" height="8" fill="#12305a"/>
+<text x="1056" y="210.0" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="bold" fill="#7ea6d6" text-anchor="start" letter-spacing="1.5">LEARNING</text>
+<path d="M24 236H1176" stroke="#12305a" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="30" y="271.0" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="1.5">DATA ANALYSIS</text>
+<path d="M260 251.0H329.4L335.4 257.0V281.0H266L260 275.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="297.7" y="270.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">pandas</text>
+<path d="M345.4 251.0H406.9L412.9 257.0V281.0H351.4L345.4 275.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="379.15" y="270.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">NumPy</text>
+<path d="M422.9 251.0H523.9L529.9 257.0V281.0H428.9L422.9 275.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="476.4" y="270.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">Matplotlib</text>
+<rect x="900" y="262.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="928" y="262.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="956" y="262.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="984" y="262.0" width="22" height="8" fill="#12305a"/>
+<rect x="1012" y="262.0" width="22" height="8" fill="#12305a"/>
+<text x="1056" y="270.0" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="bold" fill="#38bdf8" text-anchor="start" letter-spacing="1.5">WORKING</text>
+<path d="M24 296H1176" stroke="#12305a" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="30" y="331.0" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="1.5">WEB</text>
+<path d="M260 311.0H321.5L327.5 317.0V341.0H266L260 335.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="293.75" y="330.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">React</text>
+<path d="M337.5 311.0H454.3L460.3 317.0V341.0H343.5L337.5 335.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="398.9" y="330.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">Tailwind CSS</text>
+<path d="M470.3 311.0H547.6L553.6 317.0V341.0H476.3L470.3 335.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="511.95000000000005" y="330.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">FastAPI</text>
+<rect x="900" y="322.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="928" y="322.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="956" y="322.0" width="22" height="8" fill="#12305a"/>
+<rect x="984" y="322.0" width="22" height="8" fill="#12305a"/>
+<rect x="1012" y="322.0" width="22" height="8" fill="#12305a"/>
+<text x="1056" y="330.0" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="bold" fill="#7ea6d6" text-anchor="start" letter-spacing="1.5">LEARNING</text>
+<path d="M24 356H1176" stroke="#12305a" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="30" y="391.0" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="bold" fill="#e6f1ff" text-anchor="start" letter-spacing="1.5">TOOLS</text>
+<path d="M260 371.0H305.7L311.7 377.0V401.0H266L260 395.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="285.85" y="390.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">Git</text>
+<path d="M321.7 371.0H391.1L397.1 377.0V401.0H327.7L321.7 395.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="359.4" y="390.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">GitHub</text>
+<path d="M407.1 371.0H484.40000000000003L490.40000000000003 377.0V401.0H413.1L407.1 395.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="448.75" y="390.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">Jupyter</text>
+<path d="M500.40000000000003 371.0H561.9000000000001L567.9000000000001 377.0V401.0H506.40000000000003L500.40000000000003 395.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="534.1500000000001" y="390.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">Linux</text>
+<path d="M577.9000000000001 371.0H647.3000000000001L653.3000000000001 377.0V401.0H583.9000000000001L577.9000000000001 395.0Z" fill="#0a1628" stroke="#3b8fe0" stroke-width="1"/>
+<text x="615.6000000000001" y="390.5" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="normal" fill="#e6f1ff" text-anchor="middle" letter-spacing="0.3">Docker</text>
+<rect x="900" y="382.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="928" y="382.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="956" y="382.0" width="22" height="8" fill="#38bdf8"/>
+<rect x="984" y="382.0" width="22" height="8" fill="#12305a"/>
+<rect x="1012" y="382.0" width="22" height="8" fill="#12305a"/>
+<text x="1056" y="390.0" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="bold" fill="#38bdf8" text-anchor="start" letter-spacing="1.5">WORKING</text>
+</svg>
